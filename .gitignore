@@ -1,0 +1,6 @@
+*.parquet
+*.json
+*.tsv
+data/downloaded/
+data/export/part-*
+data/export/_SUCCESS
