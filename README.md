@@ -19,5 +19,3 @@ It integrates data from IMDb (movies dataset) and NASA DONKI API, applies cleani
 - Looker Studio (Google Data Studio)  
 - Parquet / CSV
 
-## Report
-For detailed explanations, architecture diagrams, schema design, batch processing steps, and visualization details, see the [full project report](link-to-your-report.pdf).
